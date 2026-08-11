@@ -1,0 +1,14 @@
+{
+    "last_updated": "2026-08-05 16:30:10",
+    "data_date": "2026-08-05",
+    "indicators": {
+        "interbank_rate": 0.0425,
+        "usd_vnd": 26080.0,
+        "vix": 16.139999389648438,
+        "oil_wti": 76.12000274658203,
+        "inflation_rate": 0.041,
+        "unemployment_rate": 0.023,
+        "gdp_growth_rate": 0.065
+    },
+    "source": "Finvista Macro Hybrid (vnstock + yfinance)"
+}

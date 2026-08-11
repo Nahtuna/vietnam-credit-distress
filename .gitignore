@@ -1,0 +1,8 @@
+.env
+__pycache__/
+*.pyc
+*.log
+.venv/
+data/raw/financial_distress/crawl_checkpoint.json
+data/raw/financial_distress/processed/
+data/raw/financial_distress/final/

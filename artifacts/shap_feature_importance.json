@@ -1,0 +1,25 @@
+{
+  "model": "ExtraTrees",
+  "top_features": {
+    "is_distressed": 0.146726,
+    "cfo_interest_coverage": 0.030237,
+    "industry_roaa_percentile": 0.025191,
+    "industry_roae_percentile": 0.016859,
+    "altman_x3": 0.016687,
+    "roaa": 0.016175,
+    "ebit_to_assets": 0.016138,
+    "industry_debt_ratio_percentile": 0.016094,
+    "roa": 0.014574,
+    "macro_debt_exposure": 0.01323,
+    "debt_ratio": 0.011865,
+    "assets_growth": 0.010328,
+    "zmijewski_x_score": 0.009495,
+    "roae": 0.008533,
+    "altman_x4": 0.007275,
+    "revenue_growth": 0.006645,
+    "ocf_to_total_debt": 0.006579,
+    "industry_adjusted_roaa": 0.006505,
+    "ocf_to_current_liabilities": 0.006485,
+    "roe": 0.006267
+  }
+}
